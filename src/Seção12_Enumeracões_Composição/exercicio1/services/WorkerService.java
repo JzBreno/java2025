@@ -1,4 +1,4 @@
-package Seção12_Enumeracões_Composição.services;
+package Seção12_Enumeracões_Composição.exercicio1.services;
 
 import Seção12_Enumeracões_Composição.exercicio1.entities.HourContract;
 import Seção12_Enumeracões_Composição.exercicio1.entities.Worker;

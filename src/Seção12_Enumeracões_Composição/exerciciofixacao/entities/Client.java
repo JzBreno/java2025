@@ -1,4 +1,4 @@
-package Seção12_Enumeracões_Composição.exerciciofixacao.entities.models;
+package Seção12_Enumeracões_Composição.exerciciofixacao.entities;
 
 public class Client {
 }
